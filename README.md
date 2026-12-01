@@ -11,6 +11,8 @@
   - [Automobile and Cycling Company KPI Tracker](https://github.com/JoshuaOjima/Automobile-Industry-KPI-Tracker)
 - <b>Automated Weather based Sales & Staffing Decision Report </b>
   - [Automated Sales & Staffing Decision Support with Zapier](https://docs.google.com/presentation/d/14IERb1JfMAyB-jE0Or_4eF6rypE6DsMUv8UWqCEx8aw/edit?usp=sharing) 
+- <b>Website development and ERP System for Hope Alive Water </b>
+  - [Hope Alive Water Website](https://hopealivewater.app))  
 - <b>Hotel Assistant Chatbot </b>
   - [Hotel Chatbot with Zapier](https://hotel-assistant-bot-33ddef.zapier.app)  
 - 🔭  I’m currently working on an <b> AI-Driven Sales & Customer Insights Dashboard</b>

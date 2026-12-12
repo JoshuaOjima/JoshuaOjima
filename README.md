@@ -7,7 +7,7 @@
   - [AI Customer Feedback Automation](https://docs.google.com/presentation/d/1r6DuaLtcSSVQm--cKXGW2uc9TXXtXAoCN1rUGujPMhc/edit?usp=sharing)
 - <b> Customer Support Workflow </b>
   - [AI Customer Support Workflow](https://docs.google.com/presentation/d/1qPQxVxSgqAwpQyYx7rALFHhaODpiA3zmJ4FwOJt3qDY/edit?usp=sharing)
-- <b>End to End Business Intelligence workflow </b>
+- <b>End to End Business Intelligence Dashboard with Power BI </b>
   - [Automobile and Cycling Company KPI Tracker](https://github.com/JoshuaOjima/Automobile-Industry-KPI-Tracker)
 - <b>Automated Weather based Sales & Staffing Decision Report </b>
   - [Automated Sales & Staffing Decision Support with Zapier](https://docs.google.com/presentation/d/14IERb1JfMAyB-jE0Or_4eF6rypE6DsMUv8UWqCEx8aw/edit?usp=sharing) 
